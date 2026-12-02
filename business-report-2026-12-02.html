@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="fr" data-report-type="freelance">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AIgile Business Hunter — 02/12/2026</title>
+<style>
+:root{
+--bg:#f7f8f6;--surface:#ffffff;--surface2:#eef4f0;--text:#17251e;--muted:#68756e;
+--line:#dce5df;--accent:#FEDB10;--accent-soft:#e5f3eb;--brand:#18543A;
+--warning:#a76a00;--danger:#b33b3b;--shadow:0 12px 36px rgba(24,84,58,.08);--radius:18px;
+--font:Arial,Helvetica,sans-serif;
+}
+html[data-report-type="freelance"]{
+--accent:#FEDB10;--accent-soft:#fff7cc;--brand:#0F2240;--surface2:#f4f1e7;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);line-height:1.5}
+a{color:var(--brand);font-weight:700}
+.container{max-width:1120px;margin:auto;padding:18px}
+.hero{background:var(--surface);border:1px solid var(--line);border-top:6px solid var(--accent);border-radius:24px;padding:28px;box-shadow:var(--shadow)}
+.brand-row{display:flex;justify-content:space-between;gap:16px;align-items:flex-start}
+.brand{display:flex;gap:12px;align-items:center}
+.logo{width:48px;height:48px;border-radius:12px;background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900}
+.brand-name{font-size:20px;font-weight:900;color:var(--brand)}
+.brand-sub{font-size:13px;color:var(--muted);font-weight:700}
+.badge{display:inline-block;padding:7px 11px;border-radius:999px;background:var(--accent-soft);color:var(--brand);border:1px solid var(--line);font-size:12px;font-weight:800}
+.hero-grid{display:grid;grid-template-columns:1.5fr .8fr;gap:24px;margin-top:28px}
+.eyebrow{text-transform:uppercase;letter-spacing:.08em;font-size:12px;font-weight:900;color:var(--brand)}
+h1{font-size:48px;line-height:1;letter-spacing:-1.8px;margin:8px 0 14px;max-width:720px}
+.lede{font-size:17px;color:var(--muted);max-width:760px}
+.pills{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
+.pill{padding:7px 10px;background:var(--surface2);border-radius:999px;font-size:12px;font-weight:800}
+.score-card{background:var(--brand);color:#fff;border-radius:20px;padding:20px}
+.score-label{font-size:12px;color:rgba(255,255,255,.7);font-weight:800}
+.score{font-size:54px;font-weight:900;line-height:1;margin:6px 0 20px}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.kpi{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.12);padding:11px;border-radius:12px}
+.kpi small{display:block;color:rgba(255,255,255,.68);font-size:10px}.kpi strong{font-size:18px}
+nav{background:var(--bg);border-bottom:1px solid var(--line)}
+.nav-inner{max-width:1120px;margin:auto;padding:10px 18px;display:flex;gap:7px;overflow:auto}
+.nav a{text-decoration:none;background:#fff;border:1px solid var(--line);padding:8px 11px;border-radius:999px;font-size:12px;white-space:nowrap}
+.nav a.primary{background:var(--brand);color:#fff}
+.section{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:var(--shadow)}
+.section-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-end;margin-bottom:16px}
+h2{margin:0;color:var(--brand);font-size:26px;letter-spacing:-.6px}
+.meta{margin:3px 0 0;color:var(--muted);font-size:13px}
+.cards{display:grid;gap:13px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}
+.card.hot{border-left:5px solid var(--accent)}
+.card.warm{border-left:5px solid var(--warning)}
+.card.verify{border-left:5px solid #8b9690}
+.card-top{display:flex;justify-content:space-between;gap:14px}
+.title{font-size:18px;font-weight:900;color:var(--brand)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.tag{font-size:10px;text-transform:uppercase;font-weight:900;padding:5px 8px;border-radius:999px;background:var(--accent-soft);color:var(--brand)}.tag.warn{background:#fff1dc;color:#805000}.tag.neutral{background:#edf0ee;color:#48554e}
+.score-badge{min-width:74px;text-align:center;padding:8px;border-radius:12px;background:var(--accent-soft);font-weight:900;color:var(--brand)}.score-badge small{display:block;font-size:9px;color:var(--muted)}
+.fields{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:13px}
+.field{background:var(--surface2);padding:10px;border-radius:11px;border:1px solid var(--line)}.field small{display:block;color:var(--muted);font-size:10px;font-weight:800;margin-bottom:3px}.field strong{font-size:13px}
+.chain{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin-top:12px}.step{background:var(--surface2);padding:9px;border-radius:10px;font-size:12px}.step b{display:block;font-size:9px;color:var(--muted);text-transform:uppercase}
+.message{margin-top:12px;background:var(--accent-soft);padding:12px;border-radius:12px;font-weight:700}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.btn{display:inline-block;text-decoration:none;padding:9px 12px;border-radius:10px;background:var(--brand);color:#fff;font-size:12px;font-weight:900}
+.btn.secondary{background:var(--surface2);color:var(--brand);border:1px solid var(--line)}
+.status{display:inline-block;padding:6px 9px;border-radius:999px;font-size:11px;font-weight:900}.status.ok{background:#e4f2e9;color:#27784d}.status.no{background:#f9e6e6;color:#a33b3b}
+table{width:100%;border-collapse:collapse;font-size:12px}th,td{text-align:left;padding:9px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:10px;text-transform:uppercase;color:var(--muted)}
+.footer{text-align:center;color:var(--muted);font-size:11px;padding:24px 0}
+@media(max-width:800px){.hero-grid{grid-template-columns:1fr}.fields{grid-template-columns:1fr}.chain{grid-template-columns:1fr 1fr}h1{font-size:38px}}
+@media(max-width:520px){.container{padding:10px}.hero,.section{padding:16px}.brand-row{flex-direction:column}.card-top{flex-direction:column}.kpis{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="container">
+<header class="hero">
+<div class="brand-row">
+<div class="brand"><div class="logo">AI</div><div><div class="brand-name">AIgile Business Hunter</div><div class="brand-sub">Sales Intelligence · aigile.lu</div></div></div>
+<div class="badge">Rapport business · 02/12/2026</div>
+</div>
+<div class="hero-grid">
+<div>
+<div class="eyebrow">Opportunités commerciales du jour</div>
+<h1>3 missions Coach Agile senior à saisir cette semaine</h1>
+<p class="lede">Recherche ciblée sur les missions freelance et les signaux de transformation. 3 missions Coach Agile senior publiées entre le 25/11 et le 01/12 en Île-de-France (BEEZEN, Byrongroup, VISIAN), 1 WARM au Mans (NORGAY, assurance). Aucune mission fraîche vérifiée au Luxembourg ni en Belgique ; 2 missions bruxelloises restent à vérifier (dates inconnues). Écart récurrent : les TJM publiés (600–750 €/j) sont sous le TJM Malt de Salim (960 €/j).</p>
+<div class="pills"><span class="pill">Free-Work direct</span><span class="pill">3 HOT Paris/IDF</span><span class="pill">Luxembourg : 0 mission fraîche</span><span class="pill">CSSF IA 31/12</span><span class="pill">AllEyesOnMe bloqué</span></div>
+</div>
+<aside class="score-card">
+<div class="score-label">Missions qualifiées</div>
+<div class="score">4</div>
+<div class="kpis">
+<div class="kpi"><small>HOT</small><strong>3</strong></div>
+<div class="kpi"><small>WARM</small><strong>1</strong></div>
+<div class="kpi"><small>Contacts</small><strong>0 vérifié</strong></div>
+<div class="kpi"><small>Brouillons</small><strong>0</strong></div>
+</div>
+</aside>
+</div>
+</header>
+</div>
+
+<nav><div class="nav-inner">
+<a class="primary" href="#priorites">Priorités</a>
+<a href="#warm">WARM</a>
+<a href="#verify">À vérifier</a>
+<a href="#signals">Signaux</a>
+<a href="#opportunities">Offres / Missions</a>
+<a href="#drafts">Gmail</a>
+<a href="#sources">Sources</a>
+<a href="#kpis">KPIs</a>
+</div></nav>
+
+<main class="container">
+<section class="section" id="priorites">
+<div class="section-head"><div><h2>Priorités du jour</h2><p class="meta">Les opportunités nécessitant une attention immédiate.</p></div></div>
+<div class="cards"><article class="card hot"><div class="card-top"><div><div class="title">Coach Agile</div><div class="meta">BEEZEN (ESN) — client final non nommé · Paris (75) — télétravail partiel</div>
+<div class="tags"><span class="tag">HOT</span><span class="tag">Mission freelance</span><span class="tag neutral">Free-Work</span><span class="tag warn">Preuve A</span></div></div>
+<div class="score-badge">HOT<small>25/11/2026 (récent, 7 j)</small></div></div>
+<div class="fields"><div class="field"><small>Plateforme / source</small><strong>Free-Work</strong></div><div class="field"><small>TJM</small><strong>650–730 €/j</strong></div><div class="field"><small>Durée</small><strong>12 mois renouvelables</strong></div><div class="field"><small>Démarrage</small><strong>10/01/2027</strong></div><div class="field"><small>Publication</small><strong>25/11/2026 (récent, 7 j)</strong></div><div class="field"><small>Preuve</small><strong>A — DIRECT (page Free-Work consultée)</strong></div><div class="field"><small>Statut</small><strong>Publiée, bouton Postuler présent — statut de pourvoi non confirmé</strong></div><div class="field"><small>Comment postuler</small><strong>Bouton « Postuler » sur Free-Work (compte Free-Work requis). Lien de candidature exact distinct non identifié — utiliser la page source.</strong></div></div>
+<div class="chain"><div class="step"><b>Signal</b>Mission freelance Coach Agile senior pour le Centre d'expertise agile d'un client : transformations complexes à l'échelle, coaching des équipes de direction, design organisationnel (domaines, produits, chaînes de valeur), PI Planning, mesure de maturité.</div><div class="step"><b>Why now</b>Publication du 25/11/2026, démarrage annoncé 10/01/2027. ANALYSE : sélection probable courant décembre.</div><div class="step"><b>Problème probable</b>HYPOTHÈSE : l'organisation passe d'un agile d'équipes à un pilotage par chaînes de valeur et manque de coachs capables de travailler au niveau direction.</div><div class="step"><b>Décideur</b>Responsable du Centre d'expertise agile côté client (non nommé) ; interlocuteur commercial : BEEZEN.</div><div class="step"><b>Offre</b>Coaching de leadership + design d'organisation produit/chaîne de valeur + mécanismes SAFe (PI Planning, capacité) + mesure de maturité.</div></div>
+<div class="message">Approche : Mettre en avant la BIL : passage de 1 à 13 équipes, Value Stream (9 équipes), coach d'organisation (13 équipes), 350+ rétrospectives.<br>Action : Postuler aujourd'hui via Free-Work ; préciser disponibilité au 10/01/2027 et TJM.</div>
+<div class="field" style="margin-top:10px"><small>Écarts</small><strong>TJM publié (650–730 €) inférieur au TJM affiché sur Malt (960 €/j). « Coaching hors IT » exigé : non attesté explicitement dans le CV.</strong></div>
+<div class="field" style="margin-top:8px"><small>CV prêt</small><strong>cv-2026-12-02-beezen-coach-agile-278.html</strong></div>
+<div class="actions"><a class="btn" href="https://www.free-work.com/fr/tech-it/job-mission/coach-agile/coach-agile-278">VOIR LA MISSION</a><a class="btn" href="https://www.free-work.com/fr/tech-it/job-mission/coach-agile/coach-agile-278">POSTULER (bouton sur la page source)</a><a class="btn secondary" href="#opportunities">COMMENT POSTULER</a></div></article><article class="card hot"><div class="card-top"><div><div class="title">Coach Agile / SAFe Senior (H/F)</div><div class="meta">Byrongroup (cabinet) — client final non nommé · Île-de-France — télétravail non précisé</div>
+<div class="tags"><span class="tag">HOT</span><span class="tag">Mission freelance</span><span class="tag neutral">Free-Work</span><span class="tag warn">Preuve A</span></div></div>
+<div class="score-badge">HOT<small>01/12/2026 (très récent, &lt;48 h)</small></div></div>
+<div class="fields"><div class="field"><small>Plateforme / source</small><strong>Free-Work</strong></div><div class="field"><small>TJM</small><strong>600–650 €/j</strong></div><div class="field"><small>Durée</small><strong>1 an renouvelable</strong></div><div class="field"><small>Démarrage</small><strong>Dès que possible</strong></div><div class="field"><small>Publication</small><strong>01/12/2026 (très récent, &lt;48 h)</strong></div><div class="field"><small>Preuve</small><strong>A — DIRECT (page Free-Work consultée)</strong></div><div class="field"><small>Statut</small><strong>Publiée hier — bouton Postuler présent</strong></div><div class="field"><small>Comment postuler</small><strong>Bouton « Postuler » sur Free-Work (compte requis). Aucun email publié. Lien de candidature exact distinct non identifié — utiliser la page source.</strong></div></div>
+<div class="chain"><div class="step"><b>Signal</b>Coach Agile SAFe senior : 5 ans+ de coaching, SAFe multi-équipes/multi-trains, structuration de l'agile à l'échelle, SDLC, RACI, Jira/Confluence/Miro, conduite du changement ; atout : SPC et IA appliquée à l'agilité.</div><div class="step"><b>Why now</b>Publication 01/12/2026, démarrage ASAP.</div><div class="step"><b>Problème probable</b>HYPOTHÈSE : trains SAFe en place mais pratiques hétérogènes ; besoin de structurer les rôles (RACI) et le cycle de delivery.</div><div class="step"><b>Décideur</b>Cabinet Byrongroup (recruteur de la mission) ; client final non nommé.</div><div class="step"><b>Offre</b>Coaching SAFe multi-trains, cadrage des rôles et du SDLC, accompagnement du changement, usage de l'IA dans les pratiques agiles (AIgile).</div></div>
+<div class="message">Approche : Angle SAFe + IA : 13 équipes SAFe à la BIL + positionnement AIgile (Scrum Augmenté et Mesuré).<br>Action : Postuler aujourd'hui (fraîcheur &lt;48 h) via Free-Work.</div>
+<div class="field" style="margin-top:10px"><small>Écarts</small><strong>SPC demandé en atout : Salim est SAFe 6 Agilist, pas SPC. TJM 600–650 € &lt; 960 €/j Malt. Lieu exact en IDF et télétravail non précisés.</strong></div>
+<div class="field" style="margin-top:8px"><small>CV prêt</small><strong>cv-2026-12-02-byrongroup-coach-agile-safe-senior.html</strong></div>
+<div class="actions"><a class="btn" href="https://www.free-work.com/fr/tech-it/job-mission/coach-agile/coach-agile-safe-senior-h-f-2">VOIR LA MISSION</a><a class="btn" href="https://www.free-work.com/fr/tech-it/job-mission/coach-agile/coach-agile-safe-senior-h-f-2">POSTULER (bouton sur la page source)</a><a class="btn secondary" href="#opportunities">COMMENT POSTULER</a></div></article><article class="card hot"><div class="card-top"><div><div class="title">Coach Agile senior</div><div class="meta">VISIAN (groupe Neurones) — « grand groupe bancaire français » · Paris (75) — télétravail partiel</div>
+<div class="tags"><span class="tag">HOT</span><span class="tag">Mission freelance</span><span class="tag neutral">Free-Work</span><span class="tag warn">Preuve A</span></div></div>
+<div class="score-badge">HOT<small>26/11/2026 (récent, 6 j)</small></div></div>
+<div class="fields"><div class="field"><small>Plateforme / source</small><strong>Free-Work</strong></div><div class="field"><small>TJM</small><strong>Non publié</strong></div><div class="field"><small>Durée</small><strong>1 an renouvelable</strong></div><div class="field"><small>Démarrage</small><strong>Dès que possible</strong></div><div class="field"><small>Publication</small><strong>26/11/2026 (récent, 6 j)</strong></div><div class="field"><small>Preuve</small><strong>A — DIRECT (page Free-Work consultée)</strong></div><div class="field"><small>Statut</small><strong>Publiée — freelance ou CDI</strong></div><div class="field"><small>Comment postuler</small><strong>Bouton « Postuler » sur Free-Work (connexion requise). Lien de candidature exact distinct non identifié — utiliser la page source.</strong></div></div>
+<div class="chain"><div class="step"><b>Signal</b>Coach agile senior pour un grand groupe bancaire : transformations à l'échelle (gouvernance, synchronisation, PI Planning, pilotage par la valeur), coaching de PM/PO/SM et managers, conduite du changement, Jira/Confluence.</div><div class="step"><b>Why now</b>Publication 26/11/2026, démarrage ASAP.</div><div class="step"><b>Problème probable</b>HYPOTHÈSE : pilotage par la valeur encore immature dans les trains bancaires ; synchronisation inter-équipes difficile.</div><div class="step"><b>Décideur</b>VISIAN (intermédiaire) ; côté banque : direction de la transformation / responsable agile (non nommé).</div><div class="step"><b>Offre</b>Coaching transformation bancaire à l'échelle : gouvernance, synchronisation, PI Planning, indicateurs de delivery.</div></div>
+<div class="message">Approche : Fit sectoriel direct : 9 ans de transformation agile dans une banque (BIL), 1 → 13 équipes.<br>Action : Postuler via Free-Work ; demander le TJM et le client.</div>
+<div class="field" style="margin-top:10px"><small>Écarts</small><strong>TJM non publié. « Coaching hors sphère IT » demandé : non attesté explicitement.</strong></div>
+<div class="field" style="margin-top:8px"><small>CV prêt</small><strong>cv-2026-12-02-visian-coach-agile-senior-27.html</strong></div>
+<div class="actions"><a class="btn" href="https://www.free-work.com/fr/tech-it/job-mission/coach-agile/coach-agile-senior-27">VOIR LA MISSION</a><a class="btn" href="https://www.free-work.com/fr/tech-it/job-mission/coach-agile/coach-agile-senior-27">POSTULER (bouton sur la page source)</a><a class="btn secondary" href="#opportunities">COMMENT POSTULER</a></div></article></div>
+</section>
+
+<section class="section" id="warm">
+<div class="section-head"><div><h2>WARM</h2><p class="meta">Opportunités crédibles avec une incertitude à traiter.</p></div></div>
+<div class="cards"><article class="card warm"><div class="card-top"><div><div class="title">Coach Agile / Consultant en Transformation Agile (H/F) – Le Mans</div><div class="meta">NORGAY (ESN) — « acteur majeur de l'assurance » (IARD) · Le Mans (72) + déplacements Chartres — présence sur site indispensable</div>
+<div class="tags"><span class="tag">WARM</span><span class="tag">Mission freelance</span><span class="tag neutral">Free-Work</span><span class="tag warn">Preuve A</span></div></div>
+<div class="score-badge">WARM<small>29/11/2026 (récent, 3 j)</small></div></div>
+<div class="fields"><div class="field"><small>Plateforme / source</small><strong>Free-Work</strong></div><div class="field"><small>TJM</small><strong>730–750 €/j</strong></div><div class="field"><small>Durée</small><strong>1 an renouvelable</strong></div><div class="field"><small>Démarrage</small><strong>03/01/2027</strong></div><div class="field"><small>Publication</small><strong>29/11/2026 (récent, 3 j)</strong></div><div class="field"><small>Preuve</small><strong>A — DIRECT (page Free-Work consultée)</strong></div><div class="field"><small>Statut</small><strong>Publiée — freelance ou CDI</strong></div><div class="field"><small>Comment postuler</small><strong>Bouton « Postuler » sur Free-Work (compte requis). Lien de candidature exact distinct non identifié — utiliser la page source.</strong></div></div>
+<div class="chain"><div class="step"><b>Signal</b>Coach agile multi-équipes pour un assureur IARD : diagnostics de maturité, plans de progression, organisation produit (PM/PO), backlog.</div><div class="step"><b>Why now</b>Publication 29/11/2026, démarrage 03/01/2027. S'inscrit dans une vague d'au moins 8 missions coach agile / directeur de projet au Mans (voir Signaux).</div><div class="step"><b>Problème probable</b>HYPOTHÈSE : programme de transformation agile d'un assureur manceau qui recrute plusieurs coachs en parallèle.</div><div class="step"><b>Décideur</b>NORGAY (intermédiaire) ; client final non nommé.</div><div class="step"><b>Offre</b>Diagnostic de maturité + plan de progression + coaching multi-équipes et organisation produit.</div></div>
+<div class="message">Approche : Mettre en avant les diagnostics de transformation et le passage 1 → 13 équipes.<br>Action : Décider la logistique (Maizières-lès-Metz ↔ Le Mans, 100 % sur site) avant de postuler.</div>
+<div class="field" style="margin-top:10px"><small>Écarts</small><strong>100 % sur site au Mans (loin de la zone prioritaire). Connaissance assurance IARD souhaitée : non présente dans le CV.</strong></div>
+<div class="field" style="margin-top:8px"><small>CV prêt</small><strong>cv-2026-12-02-norgay-coach-agile-transformation-le-mans.html</strong></div>
+<div class="actions"><a class="btn" href="https://www.free-work.com/fr/tech-it/job-mission/coach-agile/coach-agile-consultant-en-transformation-agile-h-f-le-mans">VOIR LA MISSION</a><a class="btn" href="https://www.free-work.com/fr/tech-it/job-mission/coach-agile/coach-agile-consultant-en-transformation-agile-h-f-le-mans">POSTULER (bouton sur la page source)</a><a class="btn secondary" href="#opportunities">COMMENT POSTULER</a></div></article></div>
+</section>
+
+<section class="section" id="verify">
+<div class="section-head"><div><h2>À vérifier</h2><p class="meta">Informations intéressantes mais insuffisamment confirmées.</p></div></div>
+<div class="cards"><article class="card verify"><div class="title">Agile Coach / Transfo Lead — SA Wemanity Belgium (client transport belge, Infrastructure)</div><div class="meta">Beelance · Bruxelles, télétravail partiel · 600–700 €/j · durée indéterminée · ASAP · Date non confirmée · Preuve A (page consultée, bouton « Apply for this mission » présent)</div><p style="font-size:13px">Déjà en historique depuis le 01/10/2026 (WARM). Toujours en ligne mais aucune date : statut d'ouverture incertain. Écart : FR ou NL + anglais.</p><div class="message">Action : Candidater via « Apply for this mission » (profil Beelance) si la mission est toujours ouverte ; demander la confirmation par chat Beelance.</div><div class="actions"><a class="btn secondary" href="https://beelance.io/missions/agile-coach---transfo-lead-sa-wemanity-belgium">VOIR LA SOURCE</a></div></article><article class="card verify"><div class="title">Agile Coach — Church International Ltd. (client à Bruxelles)</div><div class="meta">freelancermap · Bruxelles, hybride (2 j sur site) · freelance 12 mois · TJM non publié · Date non confirmée · Preuve A (page consultée)</div><p style="font-size:13px">Coaching backlog tribu/squad, OKR, cérémonies inter-équipes, présentation au senior leadership. Fit fort mais date de publication inconnue.</p><div class="message">Action : Vérifier la fraîcheur ; si ouverte, postuler via le bouton « Bewerben » de freelancermap.</div><div class="actions"><a class="btn secondary" href="https://www.freelancermap.de/projekt/agile-coach-2249045">VOIR LA SOURCE</a></div></article><article class="card verify"><div class="title">LuxSE — nouveau COO (Laetitia Hamon) et CIO (Maxime Aerts) au Comité exécutif</div><div class="meta">Paperjam · Luxembourg · signal corporate · Date non confirmée (article sans date visible) · Preuve A (page consultée)</div><p style="font-size:13px">FAIT : poste de COO créé, opérations restructurées « pour plus de résilience et d'efficacité », adoption de l'IA citée ; nominations soumises à l'approbation CSSF. HYPOTHÈSE : besoin de modèle opérationnel / coordination des équipes ops-IT. Pas de besoin exprimé.</p><div class="message">Action : Ne pas approcher maintenant. Revérifier la date et chercher un recrutement ou un programme concret ; décideur probable : Laetitia Hamon (COO).</div><div class="actions"><a class="btn secondary" href="https://en.paperjam.lu/article/luxembourg-stock-exchange-reshuffles-governance-to-accelerate-its-2026-strategy">VOIR LA SOURCE</a></div></article><h3 style="color:#0F2240;margin-top:18px">Écartés / non vérifiables</h3><table><tr><th>Piste</th><th>Source</th><th>Raison</th></tr><tr><td>Test Manager et Coach Agile (Luxembourg) — EUROP IT SERVICES</td><td>Free-Work, 12/11/2026</td><td>Écarté : 10 ans de tests SAP exigés, cœur Test Manager</td></tr><tr><td>Release Train Engineer / Scrum Master — fortil</td><td>jobs.fortil.group</td><td>Écarté côté business : CDI (déjà suivi par Career Hunter)</td></tr><tr><td>Scrum Master / Project Manager Agile — Halian (Free-Work)</td><td>free-work.com</td><td>Écarté : annonce expirée/supprimée (page consultée)</td></tr><tr><td>Freelance Agile Coach – Energiesector (Bonanza), Keystone, VDAB, Hellowork emagine</td><td>catsone / careers-page / vdab / hellowork</td><td>Écarté : pages en 404/410 (expirées)</td></tr><tr><td>SAFe Release Train Engineer — Tessero (moovijob, 21/10/2026)</td><td>moovijob (403)</td><td>Non vérifiable : accès refusé ; >30 jours</td></tr></table></div>
+</section>
+
+<section class="section" id="signals">
+<div class="section-head"><div><h2>Signaux</h2><p class="meta">Signaux de contexte qui peuvent ouvrir de futures opportunités.</p></div></div>
+<div class="cards"><article class="card warm"><div class="title">Vague de missions coach agile / directeur de projet au Mans (assurance)</div><div class="meta">Free-Work · Preuve A (liste consultée) · publications du 12/11 au 29/11/2026</div><p style="font-size:13px">FAIT : au moins 8 missions publiées par 8 ESN différentes (Allegis, Signe +, Management Square, NORGAY, Intuition IT, Blue Soft, KEONI, CAT-AMANIA) au Mans, plusieurs avec « assurance », TJM 358–810 €/j. ANALYSE : un client assureur manceau lance probablement une transformation agile de grande ampleur. Le client final n'est nommé nulle part : ne pas le deviner.</p><div class="message">Action : Si Salim accepte la mobilité, cibler une seule ESN (la mieux payée : Management Square 650–810 €/j, Blue Soft 630–750 €/j).</div><div class="actions"><a class="btn secondary" href="https://www.free-work.com/fr/tech-it/jobs/coach-agile">VOIR LA SOURCE</a></div></article><article class="card warm"><div class="title">CSSF / BCL — nouveau questionnaire IA, réponse attendue avant le 31/12/2026</div><div class="meta">cssf.lu · Luxembourg · lancé le 17/11/2026 · Preuve B (INDEXED — page non consultée, timeout)</div><p style="font-size:13px">FAIT (indexé) : nouvelle itération du questionnaire IA CSSF/BCL via eDesk, échéance 31/12/2026. ANALYSE : les entités financières luxembourgeoises doivent décrire leurs usages et leur gouvernance de l'IA ; une occasion de proposer un accompagnement à l'adoption de l'IA. Signal de marché, pas un prospect.</p><div class="message">Action : Préparer un post LinkedIn / une offre courte AIgile « adoption IA gouvernée » pour les équipes delivery des banques et des fonds.</div><div class="actions"><a class="btn secondary" href="https://www.cssf.lu/en/2026/11/new-edesk-procedure-questionnaire-on-artificial-intelligence/">VOIR LA SOURCE</a></div></article></div>
+</section>
+
+<section class="section" id="opportunities">
+<div class="section-head"><div><h2>Offres / Missions</h2><p class="meta">Chaque opportunité doit indiquer où la consulter et comment postuler ou contacter.</p></div></div>
+<table><tr><th>Mission</th><th>Plateforme</th><th>Lieu</th><th>TJM</th><th>Durée / début</th><th>Publiée</th><th>Où / comment postuler</th></tr><tr><td><b>Coach Agile</b><br>BEEZEN (ESN) — client final non nommé<br><span class="tag">HOT</span></td><td>Free-Work</td><td>Paris (75) — télétravail partiel</td><td>650–730 €/j</td><td>12 mois renouvelables<br>10/01/2027</td><td>25/11/2026 (récent, 7 j)</td><td><a href="https://www.free-work.com/fr/tech-it/job-mission/coach-agile/coach-agile-278">https://www.free-work.com/fr/tech-it/job-mission/coach-agile/coach-agile-278</a><br>Bouton « Postuler » sur Free-Work (compte Free-Work requis). Lien de candidature exact distinct non identifié — utiliser la page source.</td></tr><tr><td><b>Coach Agile / SAFe Senior (H/F)</b><br>Byrongroup (cabinet) — client final non nommé<br><span class="tag">HOT</span></td><td>Free-Work</td><td>Île-de-France — télétravail non précisé</td><td>600–650 €/j</td><td>1 an renouvelable<br>Dès que possible</td><td>01/12/2026 (très récent, &lt;48 h)</td><td><a href="https://www.free-work.com/fr/tech-it/job-mission/coach-agile/coach-agile-safe-senior-h-f-2">https://www.free-work.com/fr/tech-it/job-mission/coach-agile/coach-agile-safe-senior-h-f-2</a><br>Bouton « Postuler » sur Free-Work (compte requis). Aucun email publié. Lien de candidature exact distinct non identifié — utiliser la page source.</td></tr><tr><td><b>Coach Agile senior</b><br>VISIAN (groupe Neurones) — « grand groupe bancaire français »<br><span class="tag">HOT</span></td><td>Free-Work</td><td>Paris (75) — télétravail partiel</td><td>Non publié</td><td>1 an renouvelable<br>Dès que possible</td><td>26/11/2026 (récent, 6 j)</td><td><a href="https://www.free-work.com/fr/tech-it/job-mission/coach-agile/coach-agile-senior-27">https://www.free-work.com/fr/tech-it/job-mission/coach-agile/coach-agile-senior-27</a><br>Bouton « Postuler » sur Free-Work (connexion requise). Lien de candidature exact distinct non identifié — utiliser la page source.</td></tr><tr><td><b>Coach Agile / Consultant en Transformation Agile (H/F) – Le Mans</b><br>NORGAY (ESN) — « acteur majeur de l'assurance » (IARD)<br><span class="tag">WARM</span></td><td>Free-Work</td><td>Le Mans (72) + déplacements Chartres — présence sur site indispensable</td><td>730–750 €/j</td><td>1 an renouvelable<br>03/01/2027</td><td>29/11/2026 (récent, 3 j)</td><td><a href="https://www.free-work.com/fr/tech-it/job-mission/coach-agile/coach-agile-consultant-en-transformation-agile-h-f-le-mans">https://www.free-work.com/fr/tech-it/job-mission/coach-agile/coach-agile-consultant-en-transformation-agile-h-f-le-mans</a><br>Bouton « Postuler » sur Free-Work (compte requis). Lien de candidature exact distinct non identifié — utiliser la page source.</td></tr></table>
+</section>
+
+<section class="section" id="drafts">
+<div class="section-head"><div><h2>Gmail — actions préparées</h2><p class="meta">Brouillons uniquement. Aucun envoi externe automatique.</p></div><span class="status ok">Rapport interne</span></div>
+<div class="cards"><article class="card verify"><div class="title">0 brouillon de prospection créé</div><p style="font-size:13px">Toutes les opportunités qualifiées se postulent via le bouton de la plateforme (Free-Work, Beelance, freelancermap). Aucun email de recruteur ou de décideur vérifié publiquement : aucun email deviné, aucun brouillon créé.</p></article><article class="card hot"><div class="title">Rapport interne</div><p style="font-size:13px">Envoyé à salim.gocoach@gmail.com avec 4 CV HTML en pièces jointes.</p></article></div>
+</section>
+
+<section class="section" id="sources">
+<div class="section-head"><div><h2>Sources & traçabilité</h2><p class="meta">Sources réellement utilisées pour construire le rapport.</p></div></div>
+<table><tr><th>Source / requête</th><th>Preuve / accès</th><th>Résultat</th></tr><tr><td>alleyesonme.jobs (agile, scrum, transformation, change, program manager, delivery)</td><td>Accès direct BLOQUÉ (HTTP 429 Vercel Security Checkpoint) ; WebSearch site: sans résultat indexé</td><td>0 page lue — flux NON consulté</td></tr><tr><td>free-work.com — liste Coach agile + 5 fiches</td><td>A — DIRECT</td><td>16 missions listées, 5 fiches lues</td></tr><tr><td>free-work.com — filtres Luxembourg / Belgique</td><td>A — DIRECT</td><td>0 résultat</td></tr><tr><td>beelance.io, freelancermap.de</td><td>A — DIRECT</td><td>2 missions (date non confirmée)</td></tr><tr><td>Paperjam (LuxSE)</td><td>A — DIRECT</td><td>1 signal corporate</td></tr><tr><td>cssf.lu (questionnaire IA)</td><td>B — INDEXED (timeout direct)</td><td>1 signal de marché</td></tr><tr><td>WebSearch : missions LU/BE, CIO/COO LU, transformation banques/assureurs, IA LU, malt/collective</td><td>B — INDEXED</td><td>Résultats majoritairement anciens ou expirés</td></tr><tr><td>moovijob, catsone, careers-page, vdab, hellowork, mission-freelance</td><td>Échec direct (403/404/410/erreur)</td><td>Aucune exploitation</td></tr></table><p class="meta">Recherche ciblée — non exhaustive. AllEyesOnMe : plafond de 50 pages non atteint, car aucune page lue (accès bloqué).</p>
+</section>
+
+<section class="section" id="kpis">
+<div class="section-head"><div><h2>KPIs</h2><p class="meta">Qualité et actionnabilité plutôt que volume.</p></div></div>
+<table><tr><th>Indicateur</th><th>Valeur</th></tr><tr><td>Missions HOT</td><td>3</td></tr><tr><td>Missions WARM</td><td>1</td></tr><tr><td>À vérifier</td><td>3</td></tr><tr><td>Signaux de contexte</td><td>2</td></tr><tr><td>Nouveaux prospects qualifiés (HOT+WARM)</td><td>4</td></tr><tr><td>Preuve A sur HOT/WARM</td><td>4/4</td></tr><tr><td>CV HTML générés</td><td>4</td></tr><tr><td>Brouillons de prospection</td><td>0</td></tr><tr><td>Historique</td><td>prospects-history.csv : 6 lignes lues, 9 lignes ajoutées</td></tr></table>
+</section>
+
+<footer class="footer">AIgile — aigile.lu · « On mesure la vélocité. Je rends visible la solidité. » · Généré le 02/12/2026 · Accent : #FEDB10 (la valeur #FAEDB10 demandée n'est pas une couleur hexadécimale valide).</footer>
+</main>
+</body>
+</html>
